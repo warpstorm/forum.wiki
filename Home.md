@@ -1,1 +1,1 @@
-Welcome to the forum wiki!
+A half-hearted attempt at public documentation.
