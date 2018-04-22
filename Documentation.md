@@ -1,1 +1,0 @@
-A half-hearted attempt at public documentation.
