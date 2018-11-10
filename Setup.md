@@ -1,0 +1,3 @@
+## Development Environment
+
+I use Visual Studio Enterprise on a Windows 10 machine with Azure Storage Emulator running in the background. As this is an ASP.NET Core project, I have also successfully managed to get this running in an Ubuntu Linux virtual machine before. I won't hold your hand through figuring out how to set any of this up because I feel like that would create unrealistic support expectations if it didn't work.
