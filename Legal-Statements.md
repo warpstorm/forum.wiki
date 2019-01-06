@@ -4,9 +4,9 @@ We're a community that started 20 years ago to talk about video games. We're not
 We value privacy. Yours and ours.
 
 ## What Warpstorm knows about you.
-* Birthday
-* An email address
-* Site usage stuff
+* Birthday month & day, optional.
+* An email address, semi-optional.
+* Site usage stuff.
 
 ## Who can access your data
 The admins of this site have access to anything above. Our service providers could theoretically access your info as well.
@@ -16,12 +16,10 @@ It's not shared intentionally with anyone outside of Warpstorm.
 
 ## How your data is used.
 #### Birthday
-This is used to verify you are over 13 in order to comply with COPPA requirements. If you're under 13 and lie, the intent is for Warpstorm to not be liable.
-
-We also optionally display a marker by your username on your birthday. This could potentially be used by other members of the site to identify which day of the year is your birthday, but the year and your age are not shared by us.
+We optionally display a marker by your username on your birthday. This could potentially be used by other members of the site to identify which day of the year is your birthday, but the year and your age are not shared by us.
 
 #### An email address
-Warpstorm encourages you to use throwaway accounts to register, and only requires activation in order to ensure that you have an email address that supports resetting your own password.
+Warpstorm encourages you to use throwaway accounts to register, and only offers activation in order to ensure that you have an email address that supports resetting your own password.
 
 #### ASP.NET Identity Framework
 We use cookies that are provided by Microsoft's framework. They are used to simply track if you're logged in or not.
