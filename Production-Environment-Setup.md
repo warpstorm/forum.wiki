@@ -77,3 +77,6 @@ Register on imgur.com, then goto [the applications settings page](https://imgur.
 
 #### RecaptchaSecretKey / RecaptchaSiteKey / Recaptcha3SecretKey / Recaptcha3SiteKey
 Visit [the reCaptcha admin site](https://www.google.com/recaptcha/admin) and setup a v2 checkbox and a v3 account. The v3 will be used for most requests, and it will fail over to v2 when a user appears suspicious. This is used on the registration and login pages only.
+
+# Deployment
+Follow [this guide](https://docs.microsoft.com/en-us/azure/app-service/faq-deployment)
