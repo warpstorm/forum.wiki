@@ -9,6 +9,8 @@
 [[Production|Production Environment Setup]]
 
 # Development
+[[Updates break your database]]
+
 [[Request Pipeline]]
 
 [[Code Standards]]
