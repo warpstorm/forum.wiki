@@ -2,7 +2,7 @@ I use Visual Studio Enterprise on Windows 10. I have also successfully managed t
 
 Install the [Azure SDK](https://azure.microsoft.com/en-us/downloads/) to ensure you have the Azure Storage Emulator.
 
-Install any editor you want, but you'll need to make sure you can build .NET projects either through the IDE or from the command line. I have designed this solution with one project, so it will work with [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/).
+Install any editor you want, but you'll need to make sure you can build .NET projects either through the IDE or from the command line. I suggest if you don't already have it, try [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/) for free.
 
 You will need node.js installed in order for gulp to run the client side tasks such as compiling the TypeScript and styles. Visual Studio handles this for you, but users with other editors will need to do this manually.
 
