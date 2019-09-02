@@ -7,7 +7,9 @@ Install any editor you want, but you'll need to make sure you can build .NET pro
 You will need node.js installed in order for gulp to run the client side tasks such as compiling the TypeScript and styles. Visual Studio handles this for you, but users with other editors will need to do this manually.
 
 ## App Settings
-Copy the appsettings.Development.json-example file to appsettings.Development.json. The connection strings should work as-is, but you can modify them if you want. Change the imgur API string to enable automated imgur embedding when someone posts a link.
+Copy the appsettings.Development.json-example file to appsettings.Development.json. The connection strings should work as-is, but you can modify them if you want.
+
+Change the imgur API string to enable automated imgur embedding when someone posts a link. Make sure you use a separate imgur app request for your localhost development because the URL will need to be changed due to cross-origin issues with reading the URL of the pop-up.
 
 ## Database setup
 
