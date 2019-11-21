@@ -1,6 +1,6 @@
 Create a bookmarklet in your browser. Set the address to:
 
-`javascript:{void(window.open('http://warpstorm.com/Messages/Create/3?source='+encodeURIComponent(window.location.href)))}`
+`javascript:{void(window.open('http://warpstorm.com/Topics/Create/3?source='+encodeURIComponent(window.location.href)))}`
 
 You'll see this executes a javascript command which effectively pastes the URL of the page you're currently on into a new topic.
 
